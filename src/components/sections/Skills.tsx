@@ -11,7 +11,9 @@ export default function Skills({ data }: Props) {
             <h3>{name}</h3>
             <div className="tags">
               {tags.map((tag) => (
-                <span className="tag" key={tag}>{tag}</span>
+                <span className="tag" key={tag}>
+                  {tag}
+                </span>
               ))}
             </div>
           </div>

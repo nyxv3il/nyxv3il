@@ -53,7 +53,7 @@ export default function App() {
   const [error, setError] = useState<string | null>(null);
 
   const siteDataFile =
-    "https://gist.githubusercontent.com/nyxv3il/38d92f277aabd696f0c507ab880cf617/raw/7d8609d57181371efcc85423562a82c22111f5e5/fadsfdsa";
+    "https://gist.githubusercontent.com/nyxv3il/38d92f277aabd696f0c507ab880cf617/raw/98db54152f471ff0d1a463f2c1a6da0d2273fd97/fadsfdsa";
 
   useEffect(() => {
     Promise.all([
