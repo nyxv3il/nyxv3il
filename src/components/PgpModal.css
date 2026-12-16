@@ -1,0 +1,151 @@
+.pgp-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  background: var(--overlay-bg);
+  backdrop-filter: blur(8px);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.pgp-modal {
+  width: 100%;
+  max-width: 68rem;
+  background: var(--primary);
+  border: 3px solid var(--border);
+  border-radius: 1.2rem;
+  box-shadow: var(--shadow) 0 1rem 3rem;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-height: 90vh;
+  max-height: 90dvh;
+}
+
+.pgp-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.pgp-modal-title {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  color: var(--light);
+  font-family: "Montserrat Variable", sans-serif;
+}
+
+.pgp-title-icon {
+  color: var(--dark);
+  font-size: 2.2rem;
+}
+
+.pgp-modal-title h2 {
+  font-size: 2.4rem;
+  font-weight: 800;
+}
+
+.pgp-close {
+  background: var(--card);
+  color: var(--light);
+  border: 2px solid var(--border);
+  border-radius: 50%;
+  width: 3.8rem;
+  height: 3.8rem;
+  min-width: 32px;
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.pgp-close:hover {
+  background: var(--secondary);
+  border-color: var(--dark);
+  color: var(--contrast-white);
+  transform: scale(1.08);
+}
+
+.pgp-modal-body {
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 0.8rem;
+  padding: 1.6rem;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--secondary) transparent;
+}
+
+.pgp-key-block {
+  font-family: "JetBrains Mono Variable", monospace;
+  font-size: 1.25rem;
+  line-height: 1.8;
+  color: var(--light);
+  white-space: pre;
+  overflow-x: auto;
+  margin: 0;
+}
+
+.pgp-status {
+  font-family: "JetBrains Mono Variable", monospace;
+  font-size: 1.4rem;
+  color: var(--light);
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.pgp-error {
+  color: var(--dark);
+}
+
+.pgp-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 1.2rem;
+}
+
+.pgp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  background: var(--card);
+  color: var(--light);
+  border: 2px solid var(--border);
+  border-radius: 50px;
+  padding: 0.9rem 1.8rem;
+  font-family: "JetBrains Mono Variable", monospace;
+  font-size: 1.4rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: var(--shadow) 0 4px 6px;
+  transition:
+    transform 0.2s ease-in-out,
+    border-color 0.2s ease-in-out,
+    background 0.2s ease-in-out;
+}
+
+.pgp-btn:hover:not(:disabled) {
+  transform: scale(1.05);
+  border-color: var(--dark);
+  background: var(--secondary);
+}
+
+.pgp-btn:disabled {
+  opacity: 0.5;
+}
+
+.pgp-btn-secondary {
+  border-color: var(--secondary);
+}

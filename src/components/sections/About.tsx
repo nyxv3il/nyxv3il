@@ -19,12 +19,6 @@ export default function About({ data }: Props) {
         software development, networking, and cybersecurity. I'm always looking
         to learn, improve, and take on new challenges.
       </h3>
-      <p>
-        BTW I made this website with 0 use of AI <br /> Big Shoutout to{" "}
-        <a href="https://stackoverflow.com" target="_blank">
-          StackOverflow
-        </a>
-      </p>
     </section>
   );
 }

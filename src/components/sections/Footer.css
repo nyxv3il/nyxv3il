@@ -5,6 +5,7 @@ footer {
   justify-content: center;
   align-items: center;
   flex-direction: column;
+  min-width: 0;
   z-index: 1;
   margin-bottom: 3rem;
   box-shadow: var(--shadow) 0 1rem 1rem;
@@ -42,12 +43,29 @@ footer {
   transform: scale(1.1);
 }
 
-.thmBadge {
-  border: none;
-  width: 400px;
-  max-width: 100%;
-  height: 172px;
+.thmBadgeContainer {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   overflow: hidden;
+}
+
+.thmBadgeFrame {
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.thmBadge {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border: none;
+  display: block;
+  overflow: hidden;
+  transform-origin: top left;
 }
 
 footer p {
